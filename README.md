@@ -2,9 +2,9 @@
 
 <img src="hero.svg" width="100%" alt="Sahil Raj Dubey, software engineer"/>
 
-<a href="https://linkedin.com/in/sahil-raj-dubey"><img src="assets/linkedin.svg" width="150" alt="LinkedIn"/></a>
-<a href="https://sahilrajdubey.space"><img src="assets/portfolio.svg" width="150" alt="Portfolio"/></a>
-<a href="mailto:sahilrajdubey@gmail.com"><img src="assets/email.svg" width="150" alt="Email"/></a>
+<a href="https://linkedin.com/in/sahil-raj-dubey"><img src="linkedin.svg" width="150" alt="LinkedIn"/></a>
+<a href="https://sahilrajdubey.space"><img src="portfolio.svg" width="150" alt="Portfolio"/></a>
+<a href="mailto:sahilrajdubey@gmail.com"><img src="email.svg" width="150" alt="Email"/></a>
 
 <img src="architecture.svg" width="100%" alt="How I build systems: gateway, services, events, data and a RAG pipeline"/>
 
