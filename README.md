@@ -1,17 +1,13 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Sahil Raj Dubey, Software Engineer. Secure backend systems, distributed services and AI applications.">
+</picture>
 
-<img src="hero.svg" width="100%" alt="Sahil Raj Dubey, software engineer"/>
+[LinkedIn](https://linkedin.com/in/sahil-raj-dubey) &nbsp;&nbsp; [Portfolio](https://sahilrajdubey.space) &nbsp;&nbsp; [LeetCode](https://leetcode.com/u/sahilrajdubey__/) &nbsp;&nbsp; [Email](mailto:sahilrajdubey@gmail.com)
 
-<a href="https://linkedin.com/in/sahil-raj-dubey"><img src="linkedin.svg" width="150" alt="LinkedIn"/></a>
-<a href="https://sahilrajdubey.space"><img src="portfolio.svg" width="150" alt="Portfolio"/></a>
-<a href="https://leetcode.com/u/sahilrajdubey__/"><img src="leetcode.svg" width="150" alt="LeetCode"/></a>
-<a href="mailto:sahilrajdubey@gmail.com"><img src="email.svg" width="150" alt="Email"/></a>
+<br>
 
-<img src="architecture.svg" width="100%" alt="How I build systems: gateway, services, events, data and a RAG pipeline"/>
-
-<img src="stack.svg" width="100%" alt="Tools: Java, C, C++, JavaScript, Python, Spring, Spring Boot, Security, Node.js, Express, React, Next.js, HTML, CSS, Tailwind, JWT, Kafka, RabbitMQ, PostgreSQL, MySQL, MongoDB, Redis, Supabase, AWS EC2, Docker, Kubernetes, Linux, Git, Actions"/>
-
-<img src="skills.svg" width="100%" alt="Backend: Spring Boot, Spring MVC, Spring Data JPA, Spring AI, ORM, JDBC, Node.js, Express.js. Distributed systems: Microservices, API Gateway, Spring Cloud Gateway, Apache Kafka, RabbitMQ. Security: REST APIs, Spring Security, JWT, OAuth 2.0, RBAC. Data: PostgreSQL, MySQL, MongoDB, Redis, Supabase, Pinecone. Generative AI: LLM integration, Prompt engineering, Structured outputs, Streaming, Context window management, Multimodal AI, GenAI evals, Guardrails, Prompt injection defense. RAG and agents: RAG, Chunking, Hybrid search, Reranking, Vector embeddings, KNN, ANN, HNSW, IVF, PQ, AI agents, Agent harness, Tool calling, MCP. Frontend: React.js, Next.js, HTML, CSS, Tailwind CSS, Responsive UI. Cloud and DevOps: AWS EC2, Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD pipelines. Computer science: DSA, OOP / OOD, DBMS, Operating systems, Computer networks, LLD, HLD, SDLC"/>
-
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/expertise-dark.svg">
+  <img src="assets/expertise-light.svg" width="100%" alt="Backend engineering: Java, Spring Boot, Node.js, Express; JWT, OAuth 2.0, role-based access. Distributed systems: Microservices, API gateways; Event streaming and messaging. Generative AI: RAG, hybrid search, vector databases; AI agents, MCP, evals, guardrails. Data and frontend: PostgreSQL, MySQL, MongoDB, Redis; React, Next.js, Tailwind CSS. Cloud and foundations: AWS, Docker, Kubernetes, CI/CD; DSA, system design, OS, networks, DBMS">
+</picture>
