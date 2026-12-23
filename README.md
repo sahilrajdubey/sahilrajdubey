@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Sahil Raj Dubey, software engineer"/>
+<img src="hero.svg" width="100%" alt="Sahil Raj Dubey, software engineer"/>
 
 <a href="https://linkedin.com/in/sahil-raj-dubey"><img src="assets/linkedin.svg" width="150" alt="LinkedIn"/></a>
 <a href="https://sahilrajdubey.space"><img src="assets/portfolio.svg" width="150" alt="Portfolio"/></a>
